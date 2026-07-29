@@ -37,7 +37,7 @@ The game continues until the player guesses the correct number.
 ##  How to Run
 
 1. Clone this repository:
-  https://github.com/laibashahnawaz451-creator/DecodeLabs_Internship.git
+ https://github.com/laibashahnawaz451-creator/DecodeLabs_Internship_p1.git
 
 2. Open the project in any Java IDE (VS Code, IntelliJ IDEA, Eclipse, etc.).
 
